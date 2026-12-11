@@ -27,9 +27,9 @@ name = "open-mqa-dsd"
 version = "0.1.0"
 dependencies = [
  "open-mqa",
+ "rstd-thiserror",
  "serde",
  "serde_json",
- "thiserror",
 ]
 
 [[package]]
@@ -49,6 +49,11 @@ checksum = "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001"
 dependencies = [
  "proc-macro2",
 ]
+
+[[package]]
+name = "rstd-thiserror"
+version = "0.1.0"
+source = "git+https://github.com/aon-co-jp/RStd#bb748fe4cae9a75ca66825cbed4669256011559e"
 
 [[package]]
 name = "serde"
